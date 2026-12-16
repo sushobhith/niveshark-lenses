@@ -1,4 +1,5 @@
 # niveshark-lenses
+[![Tests](https://github.com/sushobhith/niveshark-lenses/actions/workflows/tests.yml/badge.svg)](https://github.com/sushobhith/niveshark-lenses/actions/workflows/tests.yml)
 
 The scoring math behind Niveshark's portfolio health checkup, and the
 scrubber that removes personal details from a statement before anything
@@ -83,6 +84,8 @@ TypeScript (Node 22.6 or newer, no dependencies to install):
 ```sh
 npm test
 ```
+
+Both suites also run on GitHub Actions on every pull request.
 
 ## License
 
